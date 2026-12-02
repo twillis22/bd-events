@@ -79,6 +79,16 @@
 "title": "AIASF: Professional Practice Committee Happy Hour",
 "url": "https://www.aiasf.org/events/professional-practice-committee-happy-hour"
 },
+"37430c99e164798a2f11ea8ec184a287@bd-events": {
+"description": "",
+"end": "2027-02-23T20:00:00-08:00",
+"location": "Center for Architecture + Design 140 Sutter Street San Francisco, CA 94104 United States",
+"source": "AIA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-02-23T17:30:00-08:00",
+"title": "AIASF: Rethinking the High-Performance Home: Carbon, Resilience, and Regenerative Design",
+"url": "https://www.aiasf.org/events/-carbon-and-beyond-rethinking-the-high-performance-home-for-a-regenerative-resilient-future"
+},
 "3aafd2081b33c01faec2a5b96d32cbdf@bd-events": {
 "description": "Categories: City Center EVENT, SACRAMENTO EVENT",
 "end": null,
@@ -98,16 +108,6 @@
 "start": "2026-12-03T00:00:00+00:00",
 "title": "Holiday Party",
 "url": "https://bomasf.org/events/events-calendar"
-},
-"3e54e2c0c770b3696e4f5e128a3a90df@bd-events": {
-"description": "",
-"end": "2026-11-10T20:00:00-08:00",
-"location": "Center for Architecture + Design 140 Sutter Street San Francisco, CA 94104",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-10T18:00:00-08:00",
-"title": "AIASF: 2026 Community Alliance Awards",
-"url": "https://www.aiasf.org/events/2026-community-alliance-awards"
 },
 "415d0e63487f48095c392de0f083f480@bd-events": {
 "description": "",
@@ -439,6 +439,16 @@
 "title": "Holiday Party - Fire & Ice: MET Gala Style",
 "url": "https://bomasf.org/events/events-calendar"
 },
+"d308fa1ae87458c6a57bb2903c56bf74@bd-events": {
+"description": "Categories: IIDA NC CHAPTER EVENT",
+"end": null,
+"location": "",
+"source": "IIDA Northern California",
+"source_region": "Bay Area",
+"start": "2027-03-10T00:00:00+00:00",
+"title": "Pioneers in Design",
+"url": "https://iidanc.org/events/pioneers-in-design-3/"
+},
 "d549d819e0809f7b7619397d9d3753fb@bd-events": {
 "description": "",
 "end": "2026-11-18T12:00:00-08:00",
@@ -458,16 +468,6 @@
 "start": "2027-01-14T13:00:00+00:00",
 "title": "CREDA NorCal Regional Symposium",
 "url": "https://members.naiopsfba.org/event-calendar/Details/creda-norcal-regional-symposium-1844753?sourceTypeId=Website"
-},
-"d9371b6bd54bf166270883645e1f889d@bd-events": {
-"description": "Asset Management\n\nPlease read carefully:\nThis class is taught virtually (live) and a free digital book is included for all registrants. If you are a current BOMA San Diego member, a physical copy of the book will be sent to you free upon request (donated by our Annual Supporting Partners). Members will need to request this at the end of checkout during registration. Click &quot;Member Registration",
-"end": "2026-11-13T17:00:00+00:00",
-"location": "Online, San Diego, CA",
-"source": "BOMA San Diego",
-"source_region": "San Diego",
-"start": "2026-11-11T08:00:00+00:00",
-"title": "Asset Management",
-"url": "https://www.bomasd.org/calendar_list.asp"
 },
 "dcd25f422c61091b1331e6eeccf7c98b@bd-events": {
 "description": "",
