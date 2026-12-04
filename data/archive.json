@@ -1,4 +1,14 @@
 {
+"0856e15b9c0f376dd92d7c7c596ad6f9@bd-events": {
+"description": "Categories: SILICON VALLEY EVENT",
+"end": null,
+"location": "",
+"source": "IIDA Northern California",
+"source_region": "Bay Area",
+"start": "2027-03-16T00:00:00+00:00",
+"title": "Sip, Style & Smile",
+"url": "https://iidanc.org/events/sip-style-smile/"
+},
 "0b0b5dd74093544b70c49e75133b6d60@bd-events": {
 "description": "",
 "end": "2026-12-01T13:30:00-08:00",
@@ -49,16 +59,6 @@
 "title": "Annual Membership Awards & TOBY Gala",
 "url": "https://www.bomasd.org/calendar_list.asp"
 },
-"358acf56554f5e1bef948854dcba40f2@bd-events": {
-"description": "",
-"end": "2026-11-12T19:30:00-08:00",
-"location": "Mr. Mahjongs 260 Kearny Street San Francisco, CA 94104 United States",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-12T17:30:00-08:00",
-"title": "AIASF: Professional Practice Committee Happy Hour",
-"url": "https://www.aiasf.org/events/professional-practice-committee-happy-hour"
-},
 "37430c99e164798a2f11ea8ec184a287@bd-events": {
 "description": "",
 "end": "2027-02-23T20:00:00-08:00",
@@ -98,16 +98,6 @@
 "start": "2026-12-08T11:00:00-08:00",
 "title": "AIASF: CA+D Holiday Market!",
 "url": "https://www.aiasf.org/events/holiday-market"
-},
-"4d60c6ba9f41bbfbb55c314df2e5a6f8@bd-events": {
-"description": "",
-"end": "2026-11-12T18:30:00-08:00",
-"location": "Berkeley California (Please register to see the exact location of this event.)",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-12T15:00:00-08:00",
-"title": "AIASF: CATALYST: Regenerative Community Development & Finance",
-"url": "https://www.aiasf.org/events/catalyst"
 },
 "4e72f25e9a0604085b85b13763e17347@bd-events": {
 "description": "",
@@ -169,16 +159,6 @@
 "title": "AIASF: Small Firms X BAYA X WiA Holiday Party",
 "url": "https://www.aiasf.org/events/small-firms-x-baya-x-wia-holiday-party"
 },
-"5f2730cd10b05a294aaaf6f0600ecbfd@bd-events": {
-"description": "",
-"end": "2026-11-12T10:30:00-08:00",
-"location": "Join Us Virtually",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-12T08:00:00-08:00",
-"title": "AIASF: Energy Code Ace Presents: Codebreaker - Multifamily Overview of Energy Code Changes",
-"url": "https://www.aiasf.org/events/energy-code-ace-presents-codebreaker---multifamily-overview-of-energy-code-changes"
-},
 "6969f7cad404d1660a8850ca3dae9bf2@bd-events": {
 "description": "",
 "end": "2027-02-11T00:00:00-08:00",
@@ -198,16 +178,6 @@
 "start": "2026-12-03T18:00:00-08:00",
 "title": "AIASF: Annual Meeting + Holiday Party",
 "url": "https://www.aiasf.org/events/annual-business-meeting"
-},
-"7721e3c518467ce32720006ff729e0b7@bd-events": {
-"description": "",
-"end": "2026-11-12T18:00:00+00:00",
-"location": "",
-"source": "NAIOP SF Bay Area",
-"source_region": "Bay Area",
-"start": "2026-11-12T16:00:00+00:00",
-"title": "Developing Leaders Tour: One Steuart Lane",
-"url": "https://members.naiopsfba.org/event-calendar/Details/developing-leaders-tour-one-steuart-lane-1926228?sourceTypeId=Website"
 },
 "782bd9bdd84bcd7d9f7ac605d6bacf0d@bd-events": {
 "description": "",
@@ -279,16 +249,6 @@
 "title": "Annual Market Forecast",
 "url": "https://nocal.corenetglobal.org/events/upcoming-events"
 },
-"a0975a985b94f1ed46e694db4e54b5ec@bd-events": {
-"description": "",
-"end": "2026-11-12T18:30:00-08:00",
-"location": "Berkeley California (Please register to see the exact location of this event.)",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-12T15:00:00-08:00",
-"title": "AIASF: CATALYST",
-"url": "https://www.aiasf.org/events/catalyst"
-},
 "a6726737015c1eb29c4f03b04d04af29@bd-events": {
 "description": "",
 "end": null,
@@ -308,26 +268,6 @@
 "start": "2026-11-17T00:00:00+00:00",
 "title": "Codes Seminar",
 "url": "https://bomasf.org/events/events-calendar"
-},
-"ae6b6ee8e5cc93a78c34c31b4f2daf8a@bd-events": {
-"description": "",
-"end": "2026-11-12T21:00:00-08:00",
-"location": "Center for Architecture + Design 140 Sutter Street San Francisco, CA 94104 United States",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-12T18:00:00-08:00",
-"title": "AIASF: Small Firms, Great Projects (SFGP) Launch Party + Presentation",
-"url": "https://www.aiasf.org/events/small-firms-great-projects-launch-party--panel-copy"
-},
-"b25fb198fd8f9bf9a6d78c187e499d35@bd-events": {
-"description": "",
-"end": "2026-11-12T21:00:00-08:00",
-"location": "The Sycamore 2140 Mission Street San Francisco, CA 94110-1248 United States",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-12T18:00:00-08:00",
-"title": "AIASF: Small Firms, Great Projects (SFGP) Happy Hour",
-"url": "https://www.aiasf.org/events/small-firms-great-projects-launch-party-"
 },
 "b73ec692cb3e527fd9080a22c2a93f24@bd-events": {
 "description": "",
