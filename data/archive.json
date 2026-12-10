@@ -1,4 +1,24 @@
 {
+"017ba0c90224e6429888044635ba652b@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-10-27T00:00:00+00:00",
+"title": "Education Webinar",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"060e146b67e0507d903cbf0843d02720@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-02-24T00:00:00+00:00",
+"title": "Membership Luncheon",
+"url": "https://bomasf.org/events/events-calendar"
+},
 "0856e15b9c0f376dd92d7c7c596ad6f9@bd-events": {
 "description": "Categories: SILICON VALLEY EVENT",
 "end": null,
@@ -8,6 +28,16 @@
 "start": "2027-03-16T00:00:00+00:00",
 "title": "Sip, Style & Smile",
 "url": "https://iidanc.org/events/sip-style-smile/"
+},
+"0879705d3372c1b27a71740ce9c5cc70@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-06-24T00:00:00+00:00",
+"title": "BOMA at the Ballpark: Game & Patio Party",
+"url": "https://bomasf.org/events/events-calendar"
 },
 "0b0b5dd74093544b70c49e75133b6d60@bd-events": {
 "description": "",
@@ -19,6 +49,16 @@
 "title": "AIASF: Design and Delivery of Parametric Architecture in the Caribbean",
 "url": "https://www.aiasf.org/events/design-and-delivery-of-parametric-architecture-in-the-caribbean"
 },
+"0cd05a6483b33d5cd41a31c1d473931b@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-06-09T00:00:00+00:00",
+"title": "June Membership Luncheon",
+"url": "https://bomasf.org/events/events-calendar"
+},
 "0fef6f46170b3bec7698b3c62dd2adf9@bd-events": {
 "description": "",
 "end": "2026-12-04T10:30:00-08:00",
@@ -28,6 +68,16 @@
 "start": "2026-12-04T09:00:00-08:00",
 "title": "AIASF: Women in Architecture 2027 Planning Meeting",
 "url": "https://www.aiasf.org/events/women-in-architecture-2027-planning-meeting"
+},
+"1007c3cdf0c74eac14d4de75872f0ed0@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-02-04T00:00:00+00:00",
+"title": "TOBY Awards Reception",
+"url": "https://bomasf.org/events/events-calendar"
 },
 "1b3ade6ecf05a16d50a69698f1ca6e51@bd-events": {
 "description": "",
@@ -48,6 +98,36 @@
 "start": "2026-11-20T18:00:00+00:00",
 "title": "Annual Membership Awards & TOBY Gala",
 "url": "https://www.bomasd.org/calendar_list.asp"
+},
+"2766e3c717ef48c8c28df596d00674c4@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-11-17T00:00:00+00:00",
+"title": "BOMA Java",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"2ba0a2120d0697aa79ffa8064a4ed286@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-11-10T00:00:00+00:00",
+"title": "Codes Webinar",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"2f1b7bdcb10b58a56e25ff7d68d14137@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-09-30T00:00:00+00:00",
+"title": "Emerging Professionals Summer Mixer",
+"url": "https://bomasf.org/events/events-calendar"
 },
 "37430c99e164798a2f11ea8ec184a287@bd-events": {
 "description": "",
@@ -89,15 +169,15 @@
 "title": "AIASF: CA+D Holiday Market!",
 "url": "https://www.aiasf.org/events/holiday-market"
 },
-"4e72f25e9a0604085b85b13763e17347@bd-events": {
+"483cbd998d515b295c8167443b04528b@bd-events": {
 "description": "",
 "end": null,
-"location": "The Cannery Place",
-"source": "CMAA NorCal",
-"source_region": "Bay Area",
-"start": "2026-11-18T00:00:00+00:00",
-"title": "Planning for California\u2019s Future: State Capital Programs & Priorities",
-"url": "https://www.cmaanorcal.org/events-1/planning-for-californias-future-state-capital-programs-priorities"
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-08-12T00:00:00+00:00",
+"title": "EP Career Success Workshop",
+"url": "https://bomasf.org/events/events-calendar"
 },
 "4e992b4761e6e5af82657da245005c2b@bd-events": {
 "description": "",
@@ -119,6 +199,16 @@
 "title": "AIASF: DIALOGUES: Eva Hagberg + Emanuele Coccia",
 "url": "https://www.aiasf.org/events/dialogues-eva-hagberg--emanuele-coccia"
 },
+"517a17b075f74c28df44e4cf75bc13b8@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-06-24T00:00:00+00:00",
+"title": "BOMA at the Ballpark: Patio Party Only",
+"url": "https://bomasf.org/events/events-calendar"
+},
 "5429bca5714ef3c8748458f128f5dd18@bd-events": {
 "description": "",
 "end": "2026-12-08T20:30:00-08:00",
@@ -139,6 +229,16 @@
 "title": "Holiday Mixer - Sacramento",
 "url": "https://www.cmaanorcal.org/events-1/holiday-mixer-sacramento-5"
 },
+"587a2fb09285e5e2c1aeb8df6815dae2@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-07-22T00:00:00+00:00",
+"title": "DEI Social Event",
+"url": "https://bomasf.org/events/events-calendar"
+},
 "5cdaa0cb0a016e4d056dd77cbea01503@bd-events": {
 "description": "",
 "end": "2026-12-16T19:30:00-08:00",
@@ -158,6 +258,16 @@
 "start": "2027-02-10T00:00:00-08:00",
 "title": "AIASF: 2027 Mass Timber Symposium",
 "url": "https://www.aiasf.org/events/masstimber"
+},
+"69f11d480271947e1511fd3f4b091aef@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-10-06T00:00:00+00:00",
+"title": "Coffee with a Cop",
+"url": "https://bomasf.org/events/events-calendar"
 },
 "7205f67f398168eb361a94f51069efc0@bd-events": {
 "description": "",
@@ -199,14 +309,14 @@
 "title": "Coffee with a Cop",
 "url": "https://bomasf.org/events/events-calendar"
 },
-"7ffb96bf4b89a65a272995e9184408d6@bd-events": {
+"7c7037449d22b057f2828f25ea11f604@bd-events": {
 "description": "",
 "end": null,
 "location": "",
 "source": "BOMA San Francisco",
 "source_region": "San Francisco",
-"start": "2026-11-19T00:00:00+00:00",
-"title": "EP Career Success Workshop",
+"start": "2027-06-03T00:00:00+00:00",
+"title": "Emerging Professionals Boat Bash",
 "url": "https://bomasf.org/events/events-calendar"
 },
 "8447decf55e9fe9a0114574ba3be313d@bd-events": {
@@ -219,6 +329,36 @@
 "title": "Career Fair",
 "url": "https://www.cmaanorcal.org/events-1/career-fair-3"
 },
+"90e1cba19b38becb53af8a56a8ce5258@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-01-28T00:00:00+00:00",
+"title": "BOMA Committee Open House",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"920a8611c885b38318eed118befd8cd3@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-05-13T00:00:00+00:00",
+"title": "BOMA Java",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"98ed2eb75bdcbd4fac605e940e8433d5@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-09-13T00:00:00+00:00",
+"title": "Annual Elmer Johnson Golf Tournament",
+"url": "https://bomasf.org/events/events-calendar"
+},
 "9f55793594c02ed332c94cf8ff4eeab8@bd-events": {
 "description": "",
 "end": null,
@@ -229,15 +369,45 @@
 "title": "Annual Market Forecast",
 "url": "https://nocal.corenetglobal.org/events/upcoming-events"
 },
-"a6726737015c1eb29c4f03b04d04af29@bd-events": {
+"9f821961683164abad9d406b781660fc@bd-events": {
 "description": "",
 "end": null,
-"location": "San Francisco, CA",
-"source": "CoreNet NorCal",
-"source_region": "Bay Area",
-"start": "2026-11-19T00:00:00+00:00",
-"title": "28th Annual CRE Awards Gala",
-"url": "https://nocal.corenetglobal.org/events/upcoming-events"
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-10-14T00:00:00+00:00",
+"title": "Annual Meeting & Luncheon",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"a46fee12cbc31c8e0ba554871e33e37f@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-09-02T00:00:00+00:00",
+"title": "CREATE Celebration",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"b1e359723d9216eef9ad12d24930c375@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-11-04T00:00:00+00:00",
+"title": "EP Career Success Workshop",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"b31bf71ffc3218e3243b83bf6161ec37@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-12-02T00:00:00+00:00",
+"title": "Holiday Party",
+"url": "https://bomasf.org/events/events-calendar"
 },
 "b73ec692cb3e527fd9080a22c2a93f24@bd-events": {
 "description": "",
@@ -259,15 +429,35 @@
 "title": "AIASF: DIALOGUES: Neeraj Bhatia + Carles Baiges",
 "url": "https://www.aiasf.org/events/dialogues-neeraj-bhatia--carles-baiges"
 },
-"c6007cf8c598019c3a9493384b21d184@bd-events": {
+"bc71ee463005fcbf907924b396fc7932@bd-events": {
 "description": "",
-"end": "2026-11-18T21:00:00-08:00",
-"location": "None",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-05-26T00:00:00+00:00",
+"title": "DEI Candid Conversation",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"c2eec820dc041ce67b387af473901650@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-07-29T00:00:00+00:00",
+"title": "PAC Spirits Tasting Experience",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"c87c4cfff8d03ebc223e0c352bad743d@bd-events": {
+"description": "",
+"end": "2026-12-17T20:30:00-08:00",
+"location": "Center for Architecture + Design 140 Sutter Street San Francisco, CA 94104 United States",
 "source": "AIA San Francisco",
 "source_region": "San Francisco",
-"start": "2026-11-18T18:00:00-08:00",
-"title": "AIASF: WiA Fall Dine Around",
-"url": "https://www.aiasf.org/events/wia-fall-dine-around"
+"start": "2026-12-17T17:30:00-08:00",
+"title": "AIASF: COTE + Friends Holiday Gathering",
+"url": "https://www.aiasf.org/events/cote--friends-holiday-gathering"
 },
 "c9094f2c05df869d54825507f5b202c7@bd-events": {
 "description": "",
@@ -277,6 +467,26 @@
 "source_region": "San Francisco",
 "start": "2026-12-03T00:00:00+00:00",
 "title": "Holiday Party - Fire & Ice: MET Gala Style",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"cc66af55ba4614a267efa651566e63ce@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-03-03T00:00:00+00:00",
+"title": "EP Career Success Workshop",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"d20473120e13baf31a9e4e21b5ced44d@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-04-07T00:00:00+00:00",
+"title": "Life Safety & Security Seminar",
 "url": "https://bomasf.org/events/events-calendar"
 },
 "d308fa1ae87458c6a57bb2903c56bf74@bd-events": {
@@ -289,15 +499,25 @@
 "title": "Pioneers in Design",
 "url": "https://iidanc.org/events/pioneers-in-design-3/"
 },
-"d549d819e0809f7b7619397d9d3753fb@bd-events": {
+"d3f12e8e4b65bcb69c614747ce04522a@bd-events": {
 "description": "",
-"end": "2026-11-18T12:00:00-08:00",
-"location": "4C Construction Systems Manufacturing Facility 2447 Industrial Parkway West Hayward, CA 94545 United States",
-"source": "AIA San Francisco",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
 "source_region": "San Francisco",
-"start": "2026-11-18T11:00:00-08:00",
-"title": "AIASF: CRAN Tour: Factory-Built Architecture with 4C",
-"url": "https://www.aiasf.org/events/cran-tour-factory-built-architecture-with-4c"
+"start": "2027-04-01T00:00:00+00:00",
+"title": "Trade Show",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"d4fbf90e3b2e32c879db1e826532d3ff@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-04-15T00:00:00+00:00",
+"title": "PAC Trivia Night",
+"url": "https://bomasf.org/events/events-calendar"
 },
 "d708b250f1905c10ec42f0f5080f4e4b@bd-events": {
 "description": "",
@@ -309,6 +529,36 @@
 "title": "CREDA NorCal Regional Symposium",
 "url": "https://members.naiopsfba.org/event-calendar/Details/creda-norcal-regional-symposium-1844753?sourceTypeId=Website"
 },
+"d8230a84c36647ce727e4712c8deea85@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-02-18T00:00:00+00:00",
+"title": "Emerging Professionals Kickoff Mixer",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"db17b033d43279945368bc56f70bde9c@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-08-19T00:00:00+00:00",
+"title": "BOMA Block Party",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"db65fd195e1ae1f014542ae0a9bcc45e@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-07-28T00:00:00+00:00",
+"title": "TOBY Awards Workshop",
+"url": "https://bomasf.org/events/events-calendar"
+},
 "dcd25f422c61091b1331e6eeccf7c98b@bd-events": {
 "description": "",
 "end": null,
@@ -319,6 +569,36 @@
 "title": "Holiday Mixer - Walnut Creek",
 "url": "https://www.cmaanorcal.org/events-1/holiday-mixer-walnut-creek-1"
 },
+"e2daf813429cd4f57ed9f7164fa13a61@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-10-21T00:00:00+00:00",
+"title": "Decarbonization Webinar",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"e6023f4e3905c200f1921f48dd4fa85b@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-02-10T00:00:00+00:00",
+"title": "Certificates of Insurance Seminar",
+"url": "https://bomasf.org/events/events-calendar"
+},
+"ebbc53cd78c14d19741a0b19513bef56@bd-events": {
+"description": "",
+"end": null,
+"location": "",
+"source": "BOMA San Francisco",
+"source_region": "San Francisco",
+"start": "2027-04-28T00:00:00+00:00",
+"title": "Education Webinar",
+"url": "https://bomasf.org/events/events-calendar"
+},
 "f26e399427976c6dcce356d752d17e92@bd-events": {
 "description": "",
 "end": "2026-12-09T12:00:00-08:00",
@@ -328,26 +608,6 @@
 "start": "2026-12-09T08:30:00-08:00",
 "title": "AIASF:  BuildSF Summit: Building San Francisco's Future",
 "url": "https://www.aiasf.org/events/-buildsf-summit-building-san-franciscos-future"
-},
-"f8c712a741cfb283d0b4c680c6d8be3c@bd-events": {
-"description": "",
-"end": "2026-11-18T10:00:00-08:00",
-"location": "Center for Architecture + Design 140 Sutter Street San Francisco, CA 94104 United States",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-18T08:30:00-08:00",
-"title": "AIASF: A Replicable Path for Living Buildings: The PAE Living Building",
-"url": "https://www.aiasf.org/events/a-replicable-path-for-living-buildings-the-pae-living-building"
-},
-"fb529e35d14b194b75dcaa3f2d8ac96d@bd-events": {
-"description": "",
-"end": "2026-11-17T20:00:00-08:00",
-"location": "Barebottle Beer Garden at Salesforce Park Salesforce Park 4th Level, 425 Mission St San Francisco, CA 94105",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-11-17T18:00:00-08:00",
-"title": "AIASF: BAYA November Happy Hour",
-"url": "https://www.aiasf.org/events/baya-november-happy-hour"
 },
 "ffccc79b2ba5e07250bd64b10206eda9@bd-events": {
 "description": "December&nbsp;Membership Luncheon\nCareer Preparation &amp; Readiness: Positioning Yourself for What&#39;s Next\n&nbsp;\nContacts: Grace Paterno, grace.paterno@cbre.com | Amanda Aaron, Amanda.Aaron@iipreit.com\n&nbsp;\n\nJoin BOMA San Diego for our December Luncheon featuring Dr. Tita Gray, leadership development expert, author and TEDx speaker, for an insightful discussion on career preparation, profes",
