@@ -179,16 +179,6 @@
 "title": "IIDA Sacramento City Center Holiday Party",
 "url": "https://iidanc.org/events/iida-sacramento-city-center-holiday-party-2/"
 },
-"415d0e63487f48095c392de0f083f480@bd-events": {
-"description": "",
-"end": "2026-12-08T14:00:00-08:00",
-"location": "Center for Architecture + Design 140 Sutter Street San Francisco, CA 94104 United States",
-"source": "AIA San Francisco",
-"source_region": "San Francisco",
-"start": "2026-12-08T11:00:00-08:00",
-"title": "AIASF: CA+D Holiday Market!",
-"url": "https://www.aiasf.org/events/holiday-market"
-},
 "46f2ae795f9e800c3c280dbfe089170f@bd-events": {
 "description": "",
 "end": null,
@@ -639,16 +629,6 @@
 "title": "TOBY Awards Workshop",
 "url": "https://bomasf.org/events/events-calendar"
 },
-"dcd25f422c61091b1331e6eeccf7c98b@bd-events": {
-"description": "",
-"end": null,
-"location": "Gibsons Irish Pub",
-"source": "CMAA NorCal",
-"source_region": "Bay Area",
-"start": "2026-12-08T00:00:00+00:00",
-"title": "Holiday Mixer - Walnut Creek",
-"url": "https://www.cmaanorcal.org/events-1/holiday-mixer-walnut-creek-1"
-},
 "e2daf813429cd4f57ed9f7164fa13a61@bd-events": {
 "description": "",
 "end": null,
@@ -709,6 +689,16 @@
 "title": "AIASF:  BuildSF Summit: Building San Francisco's Future",
 "url": "https://www.aiasf.org/events/-buildsf-summit-building-san-franciscos-future"
 },
+"f819a7a8758f15e35af3d845b797bfad@bd-events": {
+"description": "",
+"end": "2027-01-20T11:30:00+00:00",
+"location": "MODA Building, 5555 Oberlin Drive, San Diego, CA",
+"source": "BOMA San Diego",
+"source_region": "San Diego",
+"start": "2027-01-20T10:00:00+00:00",
+"title": "Sponsorship Kick Off Meeting 2027",
+"url": "https://www.bomasd.org/calendar_list.asp"
+},
 "fd848df7be105be89fbe5d6fb1bb3068@bd-events": {
 "description": "",
 "end": null,
@@ -718,15 +708,5 @@
 "start": "2027-02-11T00:00:00+00:00",
 "title": "I2SL San Diego",
 "url": "https://www.i2sl.org/san-diego"
-},
-"ffccc79b2ba5e07250bd64b10206eda9@bd-events": {
-"description": "December&nbsp;Membership Luncheon\nCareer Preparation &amp; Readiness: Positioning Yourself for What&#39;s Next\n&nbsp;\nContacts: Grace Paterno, grace.paterno@cbre.com | Amanda Aaron, Amanda.Aaron@iipreit.com\n&nbsp;\n\nJoin BOMA San Diego for our December Luncheon featuring Dr. Tita Gray, leadership development expert, author and TEDx speaker, for an insightful discussion on career preparation, profes",
-"end": "2026-12-08T13:30:00+00:00",
-"location": "Farmer &amp; The Seahorse, 10996 Torreyana Rd Ste 240, San Diego, CA",
-"source": "BOMA San Diego",
-"source_region": "San Diego",
-"start": "2026-12-08T11:00:00+00:00",
-"title": "December Membership Luncheon",
-"url": "https://www.bomasd.org/calendar_list.asp"
 }
 }
